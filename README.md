@@ -1,4 +1,7 @@
 # PROJECTS Unsupervised Machine Learning
+## Recommender system
+<img width="782" height="471" alt="recommender_system" src="https://github.com/user-attachments/assets/553744c1-b7c0-42ef-9b06-6ecaeef65e92" />
+
 The North Face ecommerce
 
 <img width="643" height="643" alt="image" src="https://github.com/user-attachments/assets/9fe4b739-1a6e-4e95-800a-6b0f9a3f4599" />
